@@ -1,0 +1,198 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+@font-face{
+    font-family: opensans;
+    font-weight: normal;
+    font-style: normal;
+    src: url("../shrift/open-sans.regular.ttf");
+}
+@font-face{
+    font-family: opensans;
+    font-weight: 300;
+    src: url("../shrift/open-sans.light.ttf");
+}
+@font-face{
+    font-family: opensans;
+    font-weight: 600;
+    
+    src: url("../shrift/open-sans.semibold.ttf");
+}
+
+@font-face{
+    font-family: opensans;
+    font-weight: 900;
+    
+    src: url("../shrift/open-sans.extrabold.ttf");
+}
+.container-fluid{
+    width: 100%;
+}
+
+.container{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+body{
+    font-family: "opensans", Arial, Helvetica, sans-serif;
+    width: 100%;
+    font-size: 16px;
+    
+}
+header .menuIcon{
+    display: none;
+}
+
+.d-flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header > .container{
+    padding: 44px 20px;
+}
+
+.imag{
+    width: 50px;
+}
+header .container .menu a{
+    font-size: 0.875em;
+    text-decoration: none;
+    color: #4b4b4e;
+    margin: 0 30px;
+
+}
+header .container .menu a:hover,
+header .container .menu a.active{
+    color: #dfa52b;
+   font-weight: 600;
+   padding-bottom: 7px;
+   border-bottom: 3px solid #dfa52b;
+}
+header form div{
+    justify-content: center;
+    padding: 10px 20px;
+    border: 1px solid #dfa52b;
+    border-radius: 50px;
+    width: 320px;
+}
+header form div #sear1{
+    border: none;
+}
+header form div #sear2{
+    width: 15px;
+    background: url(../image/magnifying-glass-solid-full.svg) no-repeat;
+    background-size: cover;
+    border: none;
+}
+header form div #sear2:hover{
+    cursor: pointer;
+}
+.image{
+    width: 25px;
+    margin-right: 7px;
+}
+header .cart{
+    align-items: flex-start;
+}
+header .cart div p{
+   font-size: 0.938em;
+     margin-bottom: 0;
+
+}
+header .cart div a{
+   font-size: 0.750em;
+   
+  color: #dfa52b;
+  
+}
+footer .container{
+    align-items: flex-start;
+}
+footer{
+    background-color: #4b4b4e;
+    padding-top: 50px;
+    padding-bottom: 20px;
+    width: 100%;
+}
+.img2{
+    width: 50px;
+
+}
+footer .left{
+    align-items: flex-start;
+}
+footer .left figure figcaption{
+    color: whitesmoke;
+    font-size: 0.875em;
+    margin-top: 20px;
+    width: 130px;
+}
+
+footer .left nav{
+    margin-left: 50px;
+}
+
+footer .left nav a{
+    display: block;
+    color: whitesmoke;
+    text-decoration: none;
+    margin-bottom: 20px;
+    font-size: 0.875em;
+}
+footer .left nav a:hover , footer .left a.active{
+    color: #dfa52b;
+}
+footer .right form div{
+    width: 458px;
+    
+    border-bottom: 1px solid white;
+}
+footer .right form input[type="text"] {
+
+    padding: 8px 0;
+    width: 100%;
+    background: none;
+    border: none;
+    
+}
+footer .right form input[type="submit"]{
+    width: 20px;
+    height: 20px;
+    background: url(../image/magnifying-glass-solid-full.svg);
+    border: none;
+}
+footer .right > div{
+    text-align: center;
+    font-size: 14px;
+    color: white;
+    margin-top: 30px;
+}  
+footer .right .box{
+    width: 50px;
+    height: 50px;
+}
+footer .right a {
+    display: inline-block;
+}
+footer .right .insta{
+    background: url("https://freelogopng.com/images/all_img/1658588801instagram-icon-png.png") no-repeat;
+    background-size: cover;
+    margin: 0;
+}
+footer .right .insta:hover{
+    background: url("https://tse4.mm.bing.net/th/id/OIP.6T4ghWmSj2gcxdcpdlkJfgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3") no-repeat;
+    background-size: cover; 
+    margin: 0;
+    border-radius: 50%;
+}
+
+footer .copyrights{
+    text-align: center;
+    color: whitesmoke;
+    font-size: 0.761em;
+}

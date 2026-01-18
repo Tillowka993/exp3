@@ -1,0 +1,167 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.block1{
+    justify-content: left;
+    align-items: flex-start;
+   justify-content: space-between;
+}
+.block1 .menu a{
+    display: block;
+    text-decoration: none;
+    color: black;
+    font-size: 1.125em;
+    margin-bottom: 5px;
+    padding: 10px 20px 10px 10px;
+    
+    border-radius: 15px;
+}
+.block1 .menu a:hover,
+.block1 .menu a.active1{
+    
+     background-color: rgb(218, 146, 13);
+    
+    color: white;
+}
+.block1 .items .sort{
+    color: #444444;
+    font-size: 1.110em;
+    margin-left: 10px;
+    margin-top: 20px;
+  
+}
+.block1 .items{
+    margin-left: 35px;
+    
+}
+.block1 .items .sort{
+    margin-bottom: 25px;
+}
+.block1 .items .sort .p1{
+    display: inline-block;
+}
+.block1 .items .sort #select{
+    border: none;
+    background-color: rgb(235, 235, 28);
+    color: rgb(218, 146, 13);
+    font-size: 0.9em;
+}
+.box figure img{
+    width: 350px;
+    border-radius: 20px;
+}
+.block1 .items .box figcaption{
+    margin-left: 23px;
+    color: #4b4b4e;
+   
+}
+.block1 .items .box figcaption span{
+ font-size: 1.250em;
+    font-weight: 600px;
+}
+.box figure figcaption p{
+    font-size: 0.938em;
+}
+.box .title{
+    color: #444444;
+    font-size: 0.875em;
+   padding-left: 23px;
+   margin-top: 10px;
+}
+.box button{
+    width: 100%;
+    padding: 12px ;
+    border-radius: 20px;
+    background-color: #dfa52b;
+    border: none;
+    color: white;
+    margin-top: 15px;
+}
+.box button:hover{
+    cursor: pointer;
+}
+
+.block1 .items .boxes{
+    flex-wrap: wrap;
+
+}
+.block1 .items .boxes .box{
+    margin-bottom: 20px;
+}
+.pagination a{
+    text-decoration: none;
+    color: #444444;
+    margin: 0 5px;
+    font-weight: 900;
+}
+.pagination a:first-child{
+    color: #dfa52b;
+    
+}
+.pagination a:hover{
+    color: #dfa52b;
+}
+.block1 .items .pagination{
+    text-align: center;
+}
+.news h2,  .adv h2 , .sub h2{
+    text-align: center;
+    margin-top: 65px;
+    margin-bottom: 65PX;
+    color: #4b4b4e;
+    font-size: 1.875em;
+    font-weight: 600;
+}
+.adv div p{
+    font-size: 1.125em;
+    color: #838388;
+    font-weight: 300;
+    max-width: 345px;
+}
+.adv div p span{
+    font-weight: bold;
+}
+.adv div figure img{
+    width: 100px;
+    border-radius: 20px;
+    align-items: start;
+    
+}
+.adv div figure {
+    text-align: center;
+    margin:0 40px ;
+    color: #a9a9a9;
+    font-size: 0.875em;
+    font-weight: 300;
+}
+.sub{
+    text-align: center;
+}
+.sub h2{
+    margin-bottom: 10px;
+}
+.sub .tittle{
+    font-size: 1.250em;
+    color: #4b4b4e;
+    font-weight:600;
+    text-align: center;
+}
+.sub form div input{
+    border-radius: 50px;
+    padding: 10px;
+    width: 250px;
+    height: 70px;
+   margin: 20px;
+}
+.sub form div input[type="submit"]{
+    background-color: black;
+    color: white;
+    font-size: 0.938em;
+    cursor: pointer;
+}
+p:not(.tittle){
+    font-size: 0.813em;
+    color: #4b4b4e;
+    margin-bottom: 60px;
+}
